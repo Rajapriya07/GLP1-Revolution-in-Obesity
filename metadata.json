@@ -1,0 +1,6 @@
+{
+  "name": "GLP-1 Revolution: Obesity Transformation Lab",
+  "description": "Interactive virtual patient simulation exploring how patient characteristics and hypothetical scenarios affect weight, BMI, and metabolic parameters over time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
